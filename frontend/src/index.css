@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Times New Roman", Times, Baskerville, serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F8FAF8;
+    color: #0E2E1D;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F1F4F2;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #C2DFD0;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94C6AB;
+  }
+}
+
+@layer components {
+  .subtle-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8E4;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px 0 rgba(14, 46, 29, 0.05), 0 1px 2px -1px rgba(14, 46, 29, 0.05);
+  }
+  
+  .subtle-card-hover {
+    transition: all 0.2s ease-in-out;
+  }
+  .subtle-card-hover:hover {
+    box-shadow: 0 4px 12px 0 rgba(14, 46, 29, 0.08);
+    border-color: #C2DFD0;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.625rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.025em;
+    border-radius: 9999px;
+  }
+}
