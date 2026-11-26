@@ -154,3 +154,4 @@ export const TrendChart: React.FC<TrendChartProps> = ({
     </div>
   );
 };
+

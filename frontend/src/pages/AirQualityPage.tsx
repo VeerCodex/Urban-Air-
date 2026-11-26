@@ -142,3 +142,4 @@ export const AirQualityPage: React.FC = () => {
     </div>
   );
 };
+

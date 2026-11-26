@@ -21,3 +21,4 @@ async def test_fallback_assistant_indoor_advice():
     response = await GeminiService.generate_response(messages=messages, context=context)
     assert "HEPA" in response.reply or "purifier" in response.reply.lower()
     assert response.safety_guidance is not None
+

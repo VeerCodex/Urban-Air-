@@ -63,3 +63,4 @@ export const AQIBadge: React.FC<AQIBadgeProps> = ({
     </span>
   );
 };
+

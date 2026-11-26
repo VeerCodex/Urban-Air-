@@ -33,3 +33,4 @@ class IndoorAssessmentResponse(BaseModel):
     dust_management: str
     rooms: List[RoomAdvice]
     daily_action_checklist: List[str]
+

@@ -78,3 +78,4 @@ export const SmogAlertBanner: React.FC<SmogAlertBannerProps> = ({
     </div>
   );
 };
+

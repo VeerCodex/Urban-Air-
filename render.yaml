@@ -13,3 +13,4 @@ services:
         value: gemini-1.5-flash
       - key: CACHE_TTL_SECONDS
         value: 900
+

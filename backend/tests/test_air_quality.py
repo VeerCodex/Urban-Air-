@@ -28,3 +28,4 @@ def test_compute_overall_aqi():
     aqi, info = compute_overall_aqi(pm25=45.0, pm10=80.0)
     assert aqi > 50
     assert "description" in info
+

@@ -72,3 +72,4 @@ async def assess_indoor_air(profile: HomeProfileRequest):
         rooms=rooms,
         daily_action_checklist=action_checklist
     )
+

@@ -11,3 +11,4 @@ async def get_daily_routine(
 ):
     """Generate dynamic, smog-aware daily routine across morning, afternoon, and evening."""
     return RecommendationEngine.generate_routine(aqi=aqi, city=city)
+

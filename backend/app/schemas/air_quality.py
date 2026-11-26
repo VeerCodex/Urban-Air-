@@ -66,3 +66,4 @@ class ComprehensiveAirQualityResponse(BaseModel):
     is_live_data: bool = True
     data_source: str = "Open-Meteo Air Quality & Weather API"
     last_updated: str
+

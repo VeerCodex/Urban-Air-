@@ -22,3 +22,4 @@ class DailyRoutinePlan(BaseModel):
     afternoon: List[RoutineItem]
     evening: List[RoutineItem]
     total_potential_co2_saving_kg: float
+

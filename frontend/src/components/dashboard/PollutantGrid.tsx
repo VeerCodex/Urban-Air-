@@ -134,3 +134,4 @@ export const PollutantGrid: React.FC<PollutantGridProps> = ({ pollutants }) => {
     </div>
   );
 };
+

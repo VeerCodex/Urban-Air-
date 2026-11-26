@@ -15,3 +15,4 @@ def test_generate_routine_severe_aqi():
     # Should recommend mask and staying indoors
     titles = [item.title for item in plan.morning + plan.afternoon + plan.evening]
     assert any("Outdoor" in t or "Seal" in t or "Purification" in t or "Mask" in t for t in titles)
+

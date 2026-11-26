@@ -283,3 +283,4 @@ The repository includes a production-ready `render.yaml`:
 - **Challenge:** PromptWars – Challenge 6 | Hack2Skill
 - **Project:** Urban Air Quality Assistant
 - **Data Providers:** Open-Meteo Atmospheric Observation API, US EPA Air Quality Division, World Health Organization (WHO)
+

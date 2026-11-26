@@ -97,3 +97,4 @@ class ImpactCalculator:
             recent_activities=sample_activities,
             calculation_methodology=methodology
         )
+

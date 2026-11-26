@@ -131,3 +131,4 @@ async def get_educational_articles():
             scientific_basis="World Health Organization (WHO) Global Air Quality Guidelines (2021 update)."
         )
     ]
+

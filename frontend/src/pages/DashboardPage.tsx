@@ -130,3 +130,4 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ setActiveTab }) =>
     </div>
   );
 };
+

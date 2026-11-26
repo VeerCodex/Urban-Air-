@@ -8,3 +8,4 @@ router = APIRouter(prefix="/sustainability", tags=["Sustainability & Impact"])
 async def get_sustainability_summary():
     """Retrieve environmental impact metrics, avoided emissions, and weekly trend."""
     return ImpactCalculator.get_summary()
+

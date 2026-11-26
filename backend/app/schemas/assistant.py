@@ -33,3 +33,4 @@ class ChatResponse(BaseModel):
     action_items: Optional[List[ActionItem]] = None
     model_mode: str = "Gemini Pro / Live GenAI" # Or "Expert Rules Engine (Fallback)"
     is_live_ai: bool = True
+

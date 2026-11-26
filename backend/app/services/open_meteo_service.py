@@ -314,3 +314,4 @@ class OpenMeteoService:
 
         cache.set(cache_key, response, ttl=settings.CACHE_TTL_SECONDS)
         return response
+

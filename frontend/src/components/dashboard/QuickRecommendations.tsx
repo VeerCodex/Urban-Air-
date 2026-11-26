@@ -115,3 +115,4 @@ export const QuickRecommendations: React.FC<QuickRecommendationsProps> = ({
     </div>
   );
 };
+

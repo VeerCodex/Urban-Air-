@@ -15,3 +15,4 @@ def setup_logger(name: str = "urban_air") -> logging.Logger:
     return logger
 
 logger = setup_logger()
+

@@ -117,3 +117,4 @@ def compute_overall_aqi(pm25: float = 0.0, pm10: float = 0.0, us_aqi: int = None
         
     category_info = get_aqi_category(calculated_aqi)
     return calculated_aqi, category_info
+

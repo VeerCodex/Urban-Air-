@@ -29,3 +29,4 @@ async def get_suggested_questions():
         "What are practical alternatives to driving in winter smog?",
         "How do I protect newborn children and elderly relatives from PM2.5?"
     ]
+

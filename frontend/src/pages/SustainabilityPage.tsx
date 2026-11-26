@@ -25,3 +25,4 @@ export const SustainabilityPage: React.FC = () => {
     </div>
   );
 };
+

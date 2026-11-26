@@ -293,3 +293,4 @@ export const ChatInterface: React.FC = () => {
     </div>
   );
 };
+

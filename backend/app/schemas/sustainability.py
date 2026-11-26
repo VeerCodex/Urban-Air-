@@ -17,3 +17,4 @@ class ImpactSummaryResponse(BaseModel):
     category_savings: Dict[str, float]
     recent_activities: List[ActivityLogEntry]
     calculation_methodology: Dict[str, str]
+

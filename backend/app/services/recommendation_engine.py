@@ -260,3 +260,4 @@ class RecommendationEngine:
             evening=evening_items,
             total_potential_co2_saving_kg=round(total_co2, 2)
         )
+

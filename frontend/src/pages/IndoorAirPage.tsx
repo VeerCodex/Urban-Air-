@@ -28,3 +28,4 @@ export const IndoorAirPage: React.FC = () => {
     </div>
   );
 };
+

@@ -218,3 +218,4 @@ class GeminiService:
 
         # Fallback to expert rules engine on failure
         return cls._generate_rule_based_reply(last_user_message, context)
+

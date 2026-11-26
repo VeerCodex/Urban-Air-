@@ -30,3 +30,4 @@ class SmogEducationalArticle(BaseModel):
     summary: str
     key_takeaways: List[str]
     scientific_basis: str
+

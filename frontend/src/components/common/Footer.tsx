@@ -148,3 +148,4 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
     </footer>
   );
 };
+

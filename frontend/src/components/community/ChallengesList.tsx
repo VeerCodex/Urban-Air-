@@ -298,3 +298,4 @@ export const ChallengesList: React.FC = () => {
     </div>
   );
 };
+

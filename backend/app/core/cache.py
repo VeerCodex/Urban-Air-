@@ -25,3 +25,4 @@ class SimpleTTLCache:
 
 # Global singleton cache instance
 cache = SimpleTTLCache(default_ttl=900)
+
